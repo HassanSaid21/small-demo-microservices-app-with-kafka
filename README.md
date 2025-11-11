@@ -1,4 +1,4 @@
-## Kafka Microservices Tutorial (Lama Dev)
+## Kafka Microservices demo app
 
 ### Overview
 This project demonstrates an event-driven microservices architecture using Apache Kafka to orchestrate a simple e‑commerce checkout flow.
